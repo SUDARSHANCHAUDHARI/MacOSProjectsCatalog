@@ -1,6 +1,6 @@
 # macOS Projects Catalog
 
-Private umbrella catalog for the **4** repositories in the SudarshanTechLabs **macOS Projects** category.
+Private umbrella catalog for the **5** repositories in the SudarshanTechLabs **macOS Projects** category.
 
 ## Repositories
 
@@ -10,6 +10,7 @@ Private umbrella catalog for the **4** repositories in the SudarshanTechLabs **m
 | [MotionDesk](https://github.com/SUDARSHANCHAUDHARI/MotionDesk) | Native macOS menu-bar app for local video wallpapers | Swift | Private |
 | [MyMacMario](https://github.com/SUDARSHANCHAUDHARI/MyMacMario) | MyMacMario — macOS app with fun Mario-inspired UI and interactions | Python | Public |
 | [PocketDeskiesMacOS](https://github.com/SUDARSHANCHAUDHARI/PocketDeskiesMacOS) | PocketDeskies — Desktop companion widgets and quick-access tools for macOS | Swift | Private |
+| [SafeDesk](https://github.com/SUDARSHANCHAUDHARI/SafeDesk) | Safety-first voice and screen agent for macOS that works inside one allowed app through Accessibility | TypeScript | Private |
 
 ## Catalog policy
 
