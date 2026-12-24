@@ -1,16 +1,20 @@
 # macOS Projects Catalog
 
-Private umbrella catalog for the **5** repositories in the SudarshanTechLabs **macOS Projects** category.
+Private umbrella catalog for the **9** repositories in the SudarshanTechLabs **macOS Projects** category.
 
 ## Repositories
 
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
+| [Batteryr](https://github.com/SUDARSHANCHAUDHARI/Batteryr) | Battery health and the apps that drain it, in your Mac's menu bar. | Swift | Private |
 | [ClaudeWrangler](https://github.com/SUDARSHANCHAUDHARI/ClaudeWrangler) | ClaudeWrangler — Claude AI workflow management and prompt orchestration | JavaScript | Public |
+| [DeskSpaces](https://github.com/SUDARSHANCHAUDHARI/DeskSpaces) | Native macOS menu-bar app for the desktop: wallpapers, desktop widgets, one-click app workflows, and presets ("Spaces") that switch wallpaper, widgets, Dock, launcher and notch together. Swift 6, sandboxed, no third-party dependencies. | Swift | Private |
+| [MeetMute](https://github.com/SUDARSHANCHAUDHARI/MeetMute) | One global hotkey to mute your microphone in any call app. | Swift | Private |
 | [MotionDesk](https://github.com/SUDARSHANCHAUDHARI/MotionDesk) | Native macOS menu-bar app for local video wallpapers | Swift | Private |
 | [MyMacMario](https://github.com/SUDARSHANCHAUDHARI/MyMacMario) | MyMacMario — macOS app with fun Mario-inspired UI and interactions | Python | Public |
 | [PocketDeskiesMacOS](https://github.com/SUDARSHANCHAUDHARI/PocketDeskiesMacOS) | PocketDeskies — Desktop companion widgets and quick-access tools for macOS | Swift | Private |
 | [SafeDesk](https://github.com/SUDARSHANCHAUDHARI/SafeDesk) | Safety-first voice and screen agent for macOS that works inside one allowed app through Accessibility | TypeScript | Private |
+| [Wifir](https://github.com/SUDARSHANCHAUDHARI/Wifir) | Live Wi-Fi quality, latency and jitter in your Mac's menu bar. | Swift | Private |
 
 ## Catalog policy
 
