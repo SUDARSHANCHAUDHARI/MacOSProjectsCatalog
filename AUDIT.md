@@ -1,33 +1,30 @@
 # macOS Projects Category Audit
 
-Audit date: 2026-08-10
-
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 4 repositories; README.md now lists 11, so the figures below are out of date.
+Audit date: 2026-12-25
 
 ## Summary
 
-- Repositories: 4
-- Private: 2
+- Repositories: 11
+- Private: 9
 - Public: 2
 - Archived: 0
-- Root README present: 4/4
-- Local repositories with uncommitted changes: 3/4
+- Root README present: 11/11
+- Local repositories with uncommitted changes: 1/11
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
-| Swift | 2 |
+| Swift | 8 |
 | JavaScript | 1 |
 | Python | 1 |
+| TypeScript | 1 |
 
 ## Local worktrees requiring care
 
 These repositories had local changes during inventory. The catalog process did not edit, stage, commit, stash, or discard them:
 
-- ClaudeWrangler (1 status entries)
-- MyMacMario (1 status entries)
-- PocketDeskiesMacOS (1 status entries)
+- DeskSpaces (3 status entries)
 
 ## Missing root README files
 
