@@ -1,6 +1,6 @@
 # macOS Projects Catalog
 
-Catalog of the **11** repositories in the SudarshanTechLabs **macOS Projects** category.
+Catalog of the **13** repositories in the SudarshanTechLabs **macOS Projects** category.
 
 Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
@@ -10,8 +10,10 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 |---|---|---|---|
 | [Batteryr](https://github.com/SUDARSHANCHAUDHARI/Batteryr) | Battery health and the apps that drain it, in your Mac's menu bar. | Swift | Private |
 | [ClaudeWrangler](https://github.com/SUDARSHANCHAUDHARI/ClaudeWrangler) | ClaudeWrangler — Claude AI workflow management and prompt orchestration | JavaScript | Public |
+| [CometCursor](https://github.com/SUDARSHANCHAUDHARI/CometCursor) | Native macOS menu-bar app that highlights the cursor with a customizable glowing halo, comet trail, and click ripples. | Swift | Private |
 | [CueLens](https://github.com/SUDARSHANCHAUDHARI/CueLens) | Teleprompter overlay for macOS | Swift | Private |
 | [DeskSpaces](https://github.com/SUDARSHANCHAUDHARI/DeskSpaces) | Native macOS menu-bar app for the desktop: wallpapers, desktop widgets, one-click app workflows, and presets ("Spaces") that switch wallpaper, widgets, Dock, launcher and notch together. Swift 6, sandboxed, no third-party dependencies. | Swift | Private |
+| [GhostDrive](https://github.com/SUDARSHANCHAUDHARI/GhostDrive) | Encrypted cloud drive for the Mac on your own storage bucket | Swift | Private |
 | [MeetMute](https://github.com/SUDARSHANCHAUDHARI/MeetMute) | One global hotkey to mute your microphone in any call app. | Swift | Private |
 | [MotionDesk](https://github.com/SUDARSHANCHAUDHARI/MotionDesk) | Native macOS menu-bar app for local video wallpapers | Swift | Private |
 | [MyMacMario](https://github.com/SUDARSHANCHAUDHARI/MyMacMario) | MyMacMario — macOS app with fun Mario-inspired UI and interactions | Python | Public |
